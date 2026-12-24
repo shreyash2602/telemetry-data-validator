@@ -26,8 +26,10 @@ A lightweight data-quality validation web app built with **Python**, **Pandas**,
    git clone [https://github.com/shreyash2602/telemetry-data-validator.git](https://github.com/shreyash2602/telemetry-data-validator.git)
    cd telemetry-data-validator
 2. Install dependencies:
+   ```bash
    pip install streamlit pandas openpyxl
-3. Run the app:
+4. Run the app:
+   ```bash
    streamlit run app.py
-4. Upload
+6. Upload
    rtu_telemetry_reference.csv first, followed by the other two sample files, to test all validation checks.   
