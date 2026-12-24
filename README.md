@@ -32,4 +32,4 @@ A lightweight data-quality validation web app built with **Python**, **Pandas**,
    ```bash
    streamlit run app.py
 6. Upload
-   rtu_telemetry_reference.csv first, followed by the other two sample files, to test all validation checks.   
+   `rtu_telemetry_reference.csv` first, followed by the other two sample files, to test all validation checks.   
